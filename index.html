@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clear, student-friendly overview of attendance, courses, and leave applications.">
+  <title>AttendX — Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">A</div>
+      <div>
+        <h1>AttendX</h1>
+        <span>STUDENT PORTAL</span>
+      </div>
+    </div>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#overview">Overview</a>
+      <a href="#courses">My courses</a>
+      <a href="#leave">Leave applications</a>
+      <a href="#faculty-review">Staff review</a>
+    </nav>
+    <div class="profile">
+      <div class="avatar" aria-hidden="true">VY</div>
+      <div class="student-picker">
+        <span>26100111003 · B.Tech CSE</span>
+        <strong>Varun Yadav</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="welcome" id="overview">
+      <div class="welcome-copy">
+        <p class="eyebrow">ACADEMIC SESSION 2025–26 <span class="eyebrow-dot"></span> SEMESTER V</p>
+        <h2>Good to see you, <span>Varun</span></h2>
+        <p class="welcome-subtitle">Here’s your attendance snapshot. Stay on track and keep up the great work.</p>
+      </div>
+      <div class="today-card">
+        <span class="today-icon" aria-hidden="true">◷</span>
+        <div><span class="today-label">TODAY</span><strong>Wed, Dec 2, 2026</strong></div>
+      </div>
+    </section>
+
+    <section class="summary-boxes" aria-label="Attendance summary">
+      <article class="box overall">
+        <div class="summary-top">
+          <div class="box-icon" aria-hidden="true">%</div>
+          <span class="summary-tag">On track</span>
+        </div>
+        <div class="summary-content">
+          <h3>Overall Attendance</h3>
+          <p class="big-number">75.6%</p>
+          <span>136 of 180 classes attended</span>
+        </div>
+        <div class="progress" role="progressbar" aria-label="Overall attendance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75.6">
+          <span style="width:75.6%"></span>
+        </div>
+      </article>
+      <article class="box">
+        <div class="box-icon neutral" aria-hidden="true">◎</div>
+        <div class="summary-content">
+          <h3>Minimum Required</h3>
+          <p class="big-number">75<span class="number-unit">%</span></p>
+          <span>University attendance requirement</span>
+        </div>
+      </article>
+      <article class="box">
+        <div class="box-icon approved" aria-hidden="true">✓</div>
+        <div class="summary-content">
+          <h3>Approved OD Leaves</h3>
+          <p class="big-number">04</p>
+          <span>Current semester</span>
+        </div>
+      </article>
+    </section>
+
+    <section class="insight-card" aria-live="polite">
+      <div class="insight-icon" aria-hidden="true">✦</div>
+      <div class="insight-copy">
+        <strong>You’re doing well!</strong>
+        <p>Keep attending your classes to stay above the 75% requirement.</p>
+      </div>
+      <a href="#courses" class="insight-link">View courses <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="card table-card" id="courses">
+      <div class="card-heading">
+        <div class="section-title">
+          <p class="eyebrow">YOUR SEMESTER AT A GLANCE</p>
+          <h2>Subject-wise attendance</h2>
+        </div>
+        <span class="roster-count">5 courses</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Subject name</th>
+              <th scope="col">Classes attended</th>
+              <th scope="col">Attendance</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="code">CS301</span></td>
+              <td><strong>Data Structures</strong></td>
+              <td>31 / 40</td>
+              <td><div class="attendance"><span>77.5%</span><div class="mini-progress"><i style="width:77.5%"></i></div></div></td>
+              <td><span class="badge safe">On track</span></td>
+            </tr>
+            <tr>
+              <td><span class="code">CS302</span></td>
+              <td><strong>Database Management</strong></td>
+              <td>29 / 38</td>
+              <td><div class="attendance"><span>76.3%</span><div class="mini-progress"><i style="width:76.3%"></i></div></div></td>
+              <td><span class="badge safe">On track</span></td>
+            </tr>
+            <tr>
+              <td><span class="code">MA301</span></td>
+              <td><strong>Discrete Mathematics</strong></td>
+              <td>26 / 36</td>
+              <td><div class="attendance danger"><span>72.2%</span><div class="mini-progress"><i style="width:72.2%"></i></div></div></td>
+              <td><span class="badge low">Below 75%</span></td>
+            </tr>
+            <tr>
+              <td><span class="code">CS303</span></td>
+              <td><strong>Computer Networks</strong></td>
+              <td>23 / 34</td>
+              <td><div class="attendance"><span>67.6%</span><div class="mini-progress"><i style="width:67.6%"></i></div></div></td>
+              <td><span class="badge low">Below 75%</span></td>
+            </tr>
+            <tr>
+              <td><span class="code">HU301</span></td>
+              <td><strong>Professional Ethics</strong></td>
+              <td>27 / 32</td>
+              <td><div class="attendance"><span>84.4%</span><div class="mini-progress"><i style="width:84.4%"></i></div></div></td>
+              <td><span class="badge safe">On track</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-footer"><span id="course-count">5 courses</span><span>Attendance data updated for this semester</span></div>
+    </section>
+
+    <section class="card form-card" id="leave">
+      <div class="card-heading">
+        <div class="section-title">
+          <p class="eyebrow">NEED TO MISS A CLASS?</p>
+          <h2>Apply for a leave</h2>
+          <p class="section-description">Send a request to your department for review.</p>
+        </div>
+      </div>
+      <div class="leave-summary">
+        <div class="form-grid">
+          <div class="field">
+            <label for="leave-type">Leave Type</label>
+            <select id="leave-type" disabled>
+              <option value="On-Duty (OD)">On-Duty (OD)</option>
+              <option value="Medical Leave">Medical leave</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="subject">Subject</label>
+            <select id="subject" disabled>
+              <option value="CS301">CS301 — Data Structures</option>
+              <option value="CS302">CS302 — Database Management</option>
+              <option value="MA301">MA301 — Discrete Mathematics</option>
+              <option value="CS303">CS303 — Computer Networks</option>
+              <option value="HU301">HU301 — Professional Ethics</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="leave-date">Date</label>
+            <input id="leave-date" type="date" value="2026-12-05" disabled>
+          </div>
+          <div class="field">
+            <label for="reason">Reason</label>
+            <input id="reason" type="text" maxlength="160" value="Technical team selection" disabled>
+          </div>
+        </div>
+        <div class="form-footer">
+          <p>For this static preview, the application form is read-only.</p>
+          <span class="button button-primary" aria-hidden="true">Submit request <span aria-hidden="true">→</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card requests-card" aria-labelledby="requests-heading">
+      <div class="card-heading">
+        <div class="section-title">
+          <p class="eyebrow">APPLICATION HISTORY</p>
+          <h2 id="requests-heading">Your leave requests</h2>
+        </div>
+        <span class="request-count" id="request-count">0 requests</span>
+      </div>
+      <div class="requests-list">
+        <article class="request-item">
+          <div class="request-main">
+            <div class="request-title">On-Duty (OD) · Data Structures</div>
+            <div class="request-meta">Dec 5, 2026 · Technical team selection</div>
+          </div>
+          <span class="request-status pending">Pending review</span>
+        </article>
+        <article class="request-item">
+          <div class="request-main">
+            <div class="request-title">Medical Leave · Discrete Mathematics</div>
+            <div class="request-meta">Nov 18, 2026 · Medical appointment</div>
+          </div>
+          <span class="request-status approved">Approved</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="faculty-workspace" id="faculty-review">
+      <div class="faculty-heading">
+        <div>
+          <p class="eyebrow">STAFF WORKSPACE · DEMO DATA</p>
+          <h2>Faculty review</h2>
+          <p>Review leave applications and check attendance across all students in this demo.</p>
+        </div>
+        <span class="local-note">Saved in this browser only</span>
+      </div>
+      <div class="faculty-stats" aria-label="Faculty dashboard summary">
+        <article class="faculty-stat"><span>Students</span><strong>6</strong></article>
+        <article class="faculty-stat"><span>Course records</span><strong>30</strong></article>
+        <article class="faculty-stat"><span>Pending requests</span><strong>3</strong></article>
+        <article class="faculty-stat"><span>Approved requests</span><strong>8</strong></article>
+      </div>
+
+      <section class="card faculty-card daily-card" aria-labelledby="daily-attendance-heading">
+        <div class="card-heading">
+          <div class="section-title">
+            <p class="eyebrow">DAILY ROLL CALL</p>
+            <h3 id="daily-attendance-heading">Take attendance</h3>
+            <p class="section-description">Choose a class, mark every student present or absent, then save.</p>
+          </div>
+          <span class="roster-count" id="roster-count">6 students</span>
+        </div>
+        <div>
+          <div class="daily-controls static-daily-controls">
+            <div class="field"><label>Class date</label><div class="static-value">December 2, 2026</div></div>
+            <div class="field"><label>Course</label><div class="static-value">CS301 — Data Structures</div></div>
+          </div>
+          <div class="table-wrap">
+            <table class="faculty-table roster-table">
+              <thead>
+                <tr>
+                  <th scope="col">Student</th>
+                  <th scope="col">Roll number</th>
+                  <th scope="col">Attendance status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Varun Yadav</td><td>26100111003</td><td><span class="badge safe">Present</span></td></tr>
+                <tr><td>Aarav Sharma</td><td>26100111004</td><td><span class="badge safe">Present</span></td></tr>
+                <tr><td>Priya Singh</td><td>26100111005</td><td><span class="badge safe">Present</span></td></tr>
+                <tr><td>Rahul Verma</td><td>26100111006</td><td><span class="badge low">Absent</span></td></tr>
+                <tr><td>Neha Gupta</td><td>26100111007</td><td><span class="badge safe">Present</span></td></tr>
+                <tr><td>Aditya Kumar</td><td>26100111008</td><td><span class="badge safe">Present</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="form-footer daily-footer">
+            <p>Class attendance snapshot — 5 present, 1 absent.</p>
+            <span class="button button-secondary" aria-hidden="true">Attendance saved</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card faculty-card" aria-labelledby="all-students-heading">
+        <div class="card-heading">
+          <div class="section-title">
+            <p class="eyebrow">ACADEMIC SNAPSHOT</p>
+            <h3 id="all-students-heading">All student attendance</h3>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="faculty-table">
+            <thead>
+              <tr>
+                <th scope="col">Student</th>
+                <th scope="col">Roll number</th>
+                <th scope="col">Classes attended</th>
+                <th scope="col">Attendance</th>
+                <th scope="col">Courses below 75%</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Varun Yadav</strong></td><td>26100111003</td><td>136 / 180</td><td>75.6%</td><td>2</td><td><span class="badge safe">On track</span></td></tr>
+              <tr><td><strong>Aarav Sharma</strong></td><td>26100111004</td><td>147 / 179</td><td>82.1%</td><td>0</td><td><span class="badge safe">On track</span></td></tr>
+              <tr><td><strong>Priya Singh</strong></td><td>26100111005</td><td>133 / 180</td><td>73.9%</td><td>2</td><td><span class="badge low">Needs attention</span></td></tr>
+              <tr><td><strong>Rahul Verma</strong></td><td>26100111006</td><td>141 / 180</td><td>78.3%</td><td>1</td><td><span class="badge safe">On track</span></td></tr>
+              <tr><td><strong>Neha Gupta</strong></td><td>26100111007</td><td>159 / 180</td><td>88.3%</td><td>0</td><td><span class="badge safe">On track</span></td></tr>
+              <tr><td><strong>Aditya Kumar</strong></td><td>26100111008</td><td>125 / 180</td><td>69.4%</td><td>3</td><td><span class="badge low">Needs attention</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card faculty-card" aria-labelledby="review-queue-heading">
+        <div class="card-heading">
+          <div class="section-title">
+            <p class="eyebrow">REVIEW QUEUE</p>
+            <h3 id="review-queue-heading">All leave applications</h3>
+          </div>
+          <span class="request-count">All requests</span>
+        </div>
+        <div class="table-wrap">
+          <table class="faculty-table request-review-table">
+            <thead>
+              <tr>
+                <th scope="col">Student</th>
+                <th scope="col">Request</th>
+                <th scope="col">Date &amp; reason</th>
+                <th scope="col">Status</th>
+                <th scope="col">Decision</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Varun Yadav</strong><span class="review-roll">26100111003</span></td><td><strong>On-Duty (OD)</strong><span class="review-detail">Data Structures</span></td><td><strong>Dec 5, 2026</strong><span class="review-detail reason-detail">Technical team selection</span></td><td><span class="request-status pending">Pending</span></td><td>Awaiting decision</td></tr>
+              <tr><td><strong>Priya Singh</strong><span class="review-roll">26100111005</span></td><td><strong>Medical Leave</strong><span class="review-detail">Professional Ethics</span></td><td><strong>Nov 29, 2026</strong><span class="review-detail reason-detail">Medical consultation</span></td><td><span class="request-status approved">Approved</span></td><td>Decision recorded</td></tr>
+              <tr><td><strong>Aditya Kumar</strong><span class="review-roll">26100111008</span></td><td><strong>On-Duty (OD)</strong><span class="review-detail">Computer Networks</span></td><td><strong>Nov 26, 2026</strong><span class="review-detail reason-detail">Inter-college competition</span></td><td><span class="request-status rejected">Rejected</span></td><td>Decision recorded</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="faculty-footnote">Approvals are a local demo only. A real deployment needs staff authentication and a shared backend.</div>
+      </section>
+    </section>
+    <footer class="footer"><span>AttendX Student Portal</span><span>Academic session 2025–26</span></footer>
+  </main>
+
+  <noscript>AttendX is fully viewable without JavaScript.</noscript>
+</body>
+</html>
